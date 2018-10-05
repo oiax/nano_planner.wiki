@@ -8,3 +8,10 @@
 
 * DigitalOcean の解説記事 [Step 5](https://www.digitalocean.com/community/tutorials/how-to-automate-elixir-phoenix-deployment-with-distillery-and-edeliver-on-ubuntu-16-04#step-5-%E2%80%94-configuring-the-project-to-use-distillery-and-edeliver) を参照して、セットアップ。
 
+## ビルド＆デプロイ
+
+```
+$ mix edeliver build release --branch=foobar
+$ mix edeliver deploy release to production
+```
+
