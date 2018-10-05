@@ -15,3 +15,32 @@ $ mix edeliver build release --branch=foobar
 $ mix edeliver deploy release to production
 ```
 
+## 起動
+
+```
+$ mix edeliever start production
+fatal: ambiguous argument 'master': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+
+EDELIVER NANO_PLANNER WITH START COMMAND
+
+-----> starting production servers
+
+production node:
+
+  user    : kuroda
+  host    : nanoplanner.oiax.jp
+  path    : /home/kuroda/app_release
+  response: ▸  Received 'pang' from nano_planner@127.0.0.1!
+▸  Possible reasons for this include:
+▸    - The cookie is mismatched between us and the target node
+▸    - We cannot establish a remote connection to the node
+▸  Received 'pang' from nano_planner@127.0.0.1!
+▸  Possible reasons for this include:
+▸    - The cookie is mismatched between us and the target node
+▸    - We cannot establish a remote connection to the node
+
+
+START DONE!
+```
