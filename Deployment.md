@@ -23,6 +23,12 @@ $ mix edeliver deploy release to production
 $ mix edeliver migrate production
 ```
 
+ビルド時間を短縮。
+
+```
+$ mix edeliver build release --branch=foobar --skip-git-clean --skip-mix-clean
+```
+
 ## シードデータ投入
 
 まだ、よい方法が見つかっていない。
