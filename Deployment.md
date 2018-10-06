@@ -29,6 +29,9 @@ $ mix edeliver migrate production
 $ mix edeliver build release --branch=foobar --skip-git-clean --skip-mix-clean
 ```
 
+* `--skip-git-clean` の意味を理解する。
+* オートバージョニングを使う場合、`--skip-mix-clean` は使えない。
+
 ## シードデータ投入
 
 まだ、よい方法が見つかっていない。
