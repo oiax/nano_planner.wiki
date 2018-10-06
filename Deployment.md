@@ -20,6 +20,7 @@
 ```
 $ mix edeliver build release --branch=foobar
 $ mix edeliver deploy release to production
+$ mix edeliver migrate production
 ```
 
 ## 起動
