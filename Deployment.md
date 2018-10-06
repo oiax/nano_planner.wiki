@@ -44,3 +44,22 @@ production node:
 
 START DONE!
 ```
+
+上記のエラーは、サーバーのポート4000を空けることにより解消される。
+
+```
+fatal: ambiguous argument 'master': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+
+EDELIVER NANO_PLANNER WITH START COMMAND
+
+-----> starting production servers
+
+production node:
+
+  user    : kuroda
+  host    : nanoplanner.oiax.jp
+  path    : /home/kuroda/app_release
+  response: already running
+```
