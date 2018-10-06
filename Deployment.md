@@ -2,7 +2,8 @@
 
 * GCP に 1CPU, 2GB Mem. の VM インスタンスを作成。
 * https://packages.erlang-solutions.com/erlang/ を見て、Erlang 21.1 と Elixir 1.7.3 をインストール。
-* 専用のユーザー `kuroda` を作成。※本当は、`exapp` ユーザーを作れば良かったと思う。
+* 他に、`npm` をインストール。
+* 専用のユーザー `kuroda` を作成。※本当は、`app` ユーザーを作れば良かったと思う。
 
 ## ソースコードの変更
 
