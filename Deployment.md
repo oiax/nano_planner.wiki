@@ -23,6 +23,12 @@ $ mix edeliver deploy release to production
 $ mix edeliver migrate production
 ```
 
+## シードデータ投入
+
+まだ、よい方法が見つかっていない。
+
+https://github.com/edeliver/edeliver/issues/116#issuecomment-230093420 を参照。
+
 ## 起動
 
 ```
