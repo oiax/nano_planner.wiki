@@ -39,7 +39,7 @@ $ mix edeliver build release --branch=foobar --skip-git-clean --skip-mix-clean
 ```text
 $ cd ~/app_release/nano_planner
 $ bin/nano_planner remote_console
-> :code.priv_dir(:nano_planner) |> Path.join("repo/seeds.exs") |> Code.require_file()
+> :code.priv_dir(:nano_planner) |> Path.join("repo/seeds.exs") |> Code.eval_file()
 ```
 
 > https://github.com/edeliver/edeliver/issues/116#issuecomment-230093420 を参照。
