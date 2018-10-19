@@ -47,7 +47,7 @@ $ bin/nano_planner remote_console
 ## 起動
 
 ```
-$ mix edeliever start production --branch=foobar
+$ mix edeliver start production --branch=foobar
 
 EDELIVER NANO_PLANNER WITH START COMMAND
 
