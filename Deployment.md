@@ -71,7 +71,7 @@ production node:
 START DONE!
 ```
 
-上記のエラーは、サーバーのポート4000を空けることにより解消される。
+上記のエラーは、サーバーのポート4000を開くことにより解消される。
 
 ```
 EDELIVER NANO_PLANNER WITH START COMMAND
@@ -85,3 +85,5 @@ production node:
   path    : /home/kuroda/app_release
   response: already running
 ```
+
+【注】サーバーのポート4000を開けていた場合でも、初回の実行時には上記のエラーが出る。別の原因か。
