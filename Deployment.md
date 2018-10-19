@@ -71,7 +71,9 @@ production node:
 START DONE!
 ```
 
-上記のエラーは、サーバーのポート4000を開くことにより解消される。
+【注】上記のような出力はエラーの発生を示唆するが、サーバーの開始には成功している。おそらく、`Received 'pang' ...` 云々のメッセージはサーバーの起動時に時間がかかっているために出力されている。
+
+もう一度、同じコマンドを実行した場合は、次のような出力となる。
 
 ```
 EDELIVER NANO_PLANNER WITH START COMMAND
@@ -85,5 +87,3 @@ production node:
   path    : /home/kuroda/app_release
   response: already running
 ```
-
-【注】サーバーのポート4000を開けていた場合でも、起動時には上記のエラーメッセージが出る。これは、サーバーの起動に時間がかかっているためと思われる。
