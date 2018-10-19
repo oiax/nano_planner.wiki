@@ -23,6 +23,8 @@ $ mix edeliver deploy release to production --branch=foobar --verbose
 $ mix edeliver migrate production
 ```
 
+【注】ビルドサーバー上の `app_config/prod.secret.exs` を書き換えた場合は、ビルドからやり直し。
+
 ビルド時間を短縮。
 
 ```
