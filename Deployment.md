@@ -47,10 +47,7 @@ $ bin/nano_planner remote_console
 ## 起動
 
 ```
-$ mix edeliever start production
-fatal: ambiguous argument 'master': unknown revision or path not in the working tree.
-Use '--' to separate paths from revisions, like this:
-'git <command> [<revision>...] -- [<file>...]'
+$ mix edeliever start production --branch=foobar
 
 EDELIVER NANO_PLANNER WITH START COMMAND
 
@@ -77,10 +74,6 @@ START DONE!
 上記のエラーは、サーバーのポート4000を空けることにより解消される。
 
 ```
-fatal: ambiguous argument 'master': unknown revision or path not in the working tree.
-Use '--' to separate paths from revisions, like this:
-'git <command> [<revision>...] -- [<file>...]'
-
 EDELIVER NANO_PLANNER WITH START COMMAND
 
 -----> starting production servers
