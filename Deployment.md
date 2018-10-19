@@ -19,7 +19,7 @@
 
 ```
 $ mix edeliver build release --branch=foobar
-$ mix edeliver deploy release to production
+$ mix edeliver deploy release to production --branch=foobar
 $ mix edeliver migrate production
 ```
 
