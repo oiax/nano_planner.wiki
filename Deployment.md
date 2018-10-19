@@ -18,8 +18,8 @@
 ## ビルド＆デプロイ
 
 ```
-$ mix edeliver build release --branch=foobar
-$ mix edeliver deploy release to production --branch=foobar
+$ mix edeliver build release --branch=foobar --verbose
+$ mix edeliver deploy release to production --branch=foobar --verbose
 $ mix edeliver migrate production
 ```
 
